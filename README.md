@@ -1,5 +1,9 @@
 # OZON Unit Economics Calculator
 
+## Быстрый деплой из GitHub
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://dashboard.render.com/blueprint/new?repo=https%3A%2F%2Fgithub.com%2Fkodzoevb-a11y%2Funit-economics)
+
 ## Что сделано
 - Разобран Excel-файл `/Users/bogdankodzoev/Downloads/Юнитка OZON.xlsx`.
 - Выгружены справочники в `data/dictionaries.json`.

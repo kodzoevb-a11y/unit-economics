@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/ozon-unit-economics/output.schema.json",
+  "title": "OzonUnitEconomicsOutput",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "columns": {
+      "type": "object",
+      "description": "Значения колонок A..AW из Excel-строки.",
+      "additionalProperties": {
+        "type": ["number", "string"]
+      }
+    },
+    "lookups": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "volumeRangeId": { "type": "string" },
+        "logisticsKey": { "type": "string" },
+        "commissionColumnName": { "type": ["string", "null"] }
+      },
+      "required": ["volumeRangeId", "logisticsKey", "commissionColumnName"]
+    }
+  },
+  "required": ["columns", "lookups"]
+}

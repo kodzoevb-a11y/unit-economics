@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OZON Unit Economics</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-o">o</span><span class="brand-zon">zon</span>
+      </div>
+      <div class="topbar-note">unit economics</div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>Калькулятор юнит-экономики OZON</h1>
+        <p class="subtitle">Формулы повторяют Excel-лист «Расчёт юнит-экономики».</p>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Параметры</h2>
+        </div>
+        <form id="calc-form" class="grid"></form>
+        <div class="actions">
+          <button id="calculate" type="button">Рассчитать</button>
+        </div>
+      </section>
+
+      <section class="panel result">
+        <h2>Результат</h2>
+        <div id="summary"></div>
+        <table id="result-table">
+          <thead>
+            <tr>
+              <th>Колонка</th>
+              <th>Поле</th>
+              <th>Значение</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

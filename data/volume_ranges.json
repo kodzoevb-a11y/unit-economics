@@ -1,0 +1,174 @@
+[
+  {
+    "minVolumeLiters": 0.0,
+    "rangeId": "1"
+  },
+  {
+    "minVolumeLiters": 0.201,
+    "rangeId": "2"
+  },
+  {
+    "minVolumeLiters": 0.401,
+    "rangeId": "3"
+  },
+  {
+    "minVolumeLiters": 0.601,
+    "rangeId": "4"
+  },
+  {
+    "minVolumeLiters": 0.801,
+    "rangeId": "5"
+  },
+  {
+    "minVolumeLiters": 1.001,
+    "rangeId": "6"
+  },
+  {
+    "minVolumeLiters": 1.251,
+    "rangeId": "7"
+  },
+  {
+    "minVolumeLiters": 1.501,
+    "rangeId": "8"
+  },
+  {
+    "minVolumeLiters": 1.751,
+    "rangeId": "9"
+  },
+  {
+    "minVolumeLiters": 2.001,
+    "rangeId": "10"
+  },
+  {
+    "minVolumeLiters": 3.001,
+    "rangeId": "11"
+  },
+  {
+    "minVolumeLiters": 4.001,
+    "rangeId": "12"
+  },
+  {
+    "minVolumeLiters": 5.001,
+    "rangeId": "13"
+  },
+  {
+    "minVolumeLiters": 6.001,
+    "rangeId": "14"
+  },
+  {
+    "minVolumeLiters": 7.001,
+    "rangeId": "15"
+  },
+  {
+    "minVolumeLiters": 8.001,
+    "rangeId": "16"
+  },
+  {
+    "minVolumeLiters": 9.001,
+    "rangeId": "17"
+  },
+  {
+    "minVolumeLiters": 10.001,
+    "rangeId": "18"
+  },
+  {
+    "minVolumeLiters": 11.001,
+    "rangeId": "19"
+  },
+  {
+    "minVolumeLiters": 12.001,
+    "rangeId": "20"
+  },
+  {
+    "minVolumeLiters": 13.001,
+    "rangeId": "21"
+  },
+  {
+    "minVolumeLiters": 14.001,
+    "rangeId": "22"
+  },
+  {
+    "minVolumeLiters": 15.001,
+    "rangeId": "23"
+  },
+  {
+    "minVolumeLiters": 17.001,
+    "rangeId": "24"
+  },
+  {
+    "minVolumeLiters": 20.001,
+    "rangeId": "25"
+  },
+  {
+    "minVolumeLiters": 25.001,
+    "rangeId": "26"
+  },
+  {
+    "minVolumeLiters": 30.001,
+    "rangeId": "27"
+  },
+  {
+    "minVolumeLiters": 35.001,
+    "rangeId": "28"
+  },
+  {
+    "minVolumeLiters": 40.001,
+    "rangeId": "29"
+  },
+  {
+    "minVolumeLiters": 45.001,
+    "rangeId": "30"
+  },
+  {
+    "minVolumeLiters": 50.001,
+    "rangeId": "31"
+  },
+  {
+    "minVolumeLiters": 60.001,
+    "rangeId": "32"
+  },
+  {
+    "minVolumeLiters": 70.001,
+    "rangeId": "33"
+  },
+  {
+    "minVolumeLiters": 80.001,
+    "rangeId": "34"
+  },
+  {
+    "minVolumeLiters": 90.001,
+    "rangeId": "35"
+  },
+  {
+    "minVolumeLiters": 100.001,
+    "rangeId": "36"
+  },
+  {
+    "minVolumeLiters": 125.001,
+    "rangeId": "37"
+  },
+  {
+    "minVolumeLiters": 150.001,
+    "rangeId": "38"
+  },
+  {
+    "minVolumeLiters": 175.001,
+    "rangeId": "39"
+  },
+  {
+    "minVolumeLiters": 200.001,
+    "rangeId": "40"
+  },
+  {
+    "minVolumeLiters": 400.001,
+    "rangeId": "41"
+  },
+  {
+    "minVolumeLiters": 600.001,
+    "rangeId": "42"
+  },
+  {
+    "minVolumeLiters": 800.001,
+    "rangeId": "43"
+  }
+]

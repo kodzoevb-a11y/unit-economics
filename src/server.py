@@ -69,7 +69,7 @@ class UnitEconomicsHandler(SimpleHTTPRequestHandler):
         self._send_json(result)
 
 
-def run(host: str = "127.0.0.1", port: int = 8000) -> None:
+def run(host: str = "0.0.0.0", port: int = 8000) -> None:
     bind_host = os.getenv("HOST", host)
     bind_port = int(os.getenv("PORT", str(port)))
 
